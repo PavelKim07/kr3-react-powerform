@@ -170,6 +170,9 @@ export function Footer() {
             <MapPin size={17} /> Москва, просп. Вернадского, 78
           </p>
           <p>
+            <Phone size={17} /> +7 (099) 526-48-17
+          </p>
+          <p>
             <Clock size={17} /> Пн–Вс, 10:00–21:00
           </p>
           <p>
