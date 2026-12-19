@@ -77,7 +77,7 @@ export function ShopProvider({ children }) {
     };
     setOrders((prev) => [order, ...prev]);
     setCart([]);
-    notify("Демонстрационный заказ оформлен");
+    notify("Заказ сохранён");
     return order;
   };
   const addReview = (data) => {
@@ -93,7 +93,7 @@ export function ShopProvider({ children }) {
   };
   const bookAppointment = (data) => {
     setAppointments((prev) => [{ ...data, id: crypto.randomUUID() }, ...prev]);
-    notify("Консультация записана (демо)");
+    notify("Запись сохранена");
   };
   const cancelAppointment = (id) => {
     setAppointments((prev) =>

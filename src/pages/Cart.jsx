@@ -51,8 +51,7 @@ export default function Cart() {
           <CheckCircle2 size={54} />
           <h2>Заказ {done.id} оформлен!</h2>
           <p>
-            Демонстрационный заказ на {money(done.total)} сохранён в истории
-            покупок. Деньги не списаны.
+            Заказ на {money(done.total)} сохранён в истории. Деньги не списаны, товары не отправляются.
           </p>
           <div className="hero-actions">
             <Link className="btn primary" to="/account">
@@ -89,8 +88,7 @@ export default function Cart() {
                 </button>
                 <h2>Оформление заказа</h2>
                 <p className="muted">
-                  Демо-форма. Используйте вымышленные данные. Реальная отправка
-                  не производится.
+                  Оплата и отправка товаров недоступны. Заказ сохраняется в браузере. Не вводите реальные персональные данные.
                 </p>
                 <label>
                   Имя / псевдоним
@@ -115,19 +113,18 @@ export default function Cart() {
                 </label>
                 {delivery === "Курьер" && (
                   <label>
-                    Демонстрационный адрес
+                    Адрес доставки
                     <input
                       required
                       minLength={5}
                       value={address}
                       onChange={(e) => setAddress(e.target.value)}
-                      placeholder="Москва, учебный адрес"
+                      placeholder="Город, улица, дом"
                     />
                   </label>
                 )}
                 <label className="check">
-                  <input type="checkbox" required /> Понимаю, что заказ учебный
-                  и без оплаты
+                  <input type="checkbox" required /> Подтверждаю оформление без оплаты и доставки
                 </label>
                 <button
                   className="btn primary full"
@@ -136,7 +133,7 @@ export default function Cart() {
                     (delivery === "Курьер" && address.trim().length < 5)
                   }
                 >
-                  Подтвердить демо-заказ <ArrowRight />
+                  Подтвердить заказ <ArrowRight />
                 </button>
               </form>
             ) : (

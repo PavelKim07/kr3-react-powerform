@@ -72,7 +72,7 @@ function ProductDetail({ id }) {
             {money(p.price)} {p.oldPrice && <del>{money(p.oldPrice)}</del>}
           </div>
           <p className="stock">
-            <Check size={18} /> В наличии (демо)
+            <Check size={18} /> В наличии
           </p>
           <div className="detail-actions">
             <div className="quantity">
@@ -138,8 +138,7 @@ function ProductDetail({ id }) {
             </div>
           </dl>
           <p className="muted">
-            Демонстрационные характеристики; перед применением реального
-            продукта проверьте его маркировку.
+            Информация о характеристиках носит справочный характер. Перед применением проверяйте маркировку продукта.
           </p>
         </div>
       </section>

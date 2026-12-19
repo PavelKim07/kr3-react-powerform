@@ -2246,3 +2246,11 @@ textarea {
   .nav-main .logo small {font-size: 19px;}
   .nav-actions .icon-btn {min-width: 29px; width: 29px;}
 }
+.footer-bottom {
+  font-size: 13px;
+  min-height: 46px;
+  padding-right: 100px;
+}
+@media (max-width: 540px) {
+  .footer-bottom {padding-right: 112px; min-height: 54px;}
+}

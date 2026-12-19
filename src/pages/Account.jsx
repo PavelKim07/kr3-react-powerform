@@ -33,7 +33,7 @@ export default function Account() {
       <PageHeading
         kicker="Личный кабинет"
         title="Личный кабинет"
-        description="Управляй демонстрационным профилем, покупками и записями."
+        description="Управляй профилем, заказами и записями."
       />
       <div className="account-layout">
         <aside className="panel account-profile">
@@ -42,7 +42,7 @@ export default function Account() {
           </div>
           <h2>{profile ? profile.name : "Гость"}</h2>
           <p className="muted">
-            Локальный демо-профиль, без регистрации на сервере.
+            Данные профиля сохраняются в твоём браузере.
           </p>
           <form
             onSubmit={(e) => {
@@ -68,7 +68,7 @@ export default function Account() {
               className="btn primary full"
               disabled={name.trim().length < 2}
             >
-              {profile ? "Сохранить имя" : "Создать демо-профиль"}
+              {profile ? "Сохранить имя" : "Создать профиль"}
             </button>
           </form>
           {profile && (
@@ -77,7 +77,7 @@ export default function Account() {
               onClick={() => {
                 setProfile(null);
                 setName("");
-                notify("Вы вышли из демо-профиля");
+                notify("Вы вышли из профиля");
               }}
             >
               <LogOut size={18} /> Выйти
@@ -115,7 +115,7 @@ export default function Account() {
                         </small>
                       </div>
                       <b>{money(o.total)}</b>
-                      <span className="status">Демо</span>
+                      <span className="status">Сохранён</span>
                     </summary>
                     {o.items.map((i) => (
                       <p key={i.id}>
@@ -142,7 +142,7 @@ export default function Account() {
                       {a.date} · {a.time} · {a.name}
                     </p>
                     <span className="status">
-                      {a.cancelled ? "Отменена" : "Запланирована (демо)"}
+                      {a.cancelled ? "Отменена" : "Запланирована"}
                     </span>
                   </div>
                   {!a.cancelled && (
@@ -172,7 +172,7 @@ export default function Account() {
         <div className="info-grid">
           {[
             ["/catalog", "Каталог", "Найди подходящие товары"],
-            ["/cart", "Корзина", "Оформи демонстрационный заказ"],
+            ["/cart", "Корзина", "Оформи заказ"],
             ["/consultation", "Консультация", "Выбери дату и время"],
           ].map(([url, t, d]) => (
             <Link className="panel shortcut" to={url} key={url}>

@@ -54,7 +54,7 @@ export function Navbar() {
       <div className="topline">
         <div className="container">
           <span>
-            <MapPin size={13} /> Москва · демонстрационный магазин
+            <MapPin size={13} /> Москва
           </span>
           <span>Бесплатная доставка от 5 000 ₽</span>
           <Link to="/contacts">
@@ -147,10 +147,9 @@ export function Footer() {
         <div>
           <Logo />
           <p>Спортивное питание и аксессуары для тех, кто выбирает движение.</p>
-          <span className="footer-note">Учебный проект · РТУ МИРЭА</span>
         </div>
         <div>
-          <h3>Навигация</h3>
+          <h3>Разделы сайта</h3>
           {nav.map(([url, label]) => (
             <Link key={url} to={url}>
               {label}
@@ -166,9 +165,9 @@ export function Footer() {
           <Link to="/about#faq">Частые вопросы</Link>
         </div>
         <div>
-          <h3>Контакты</h3>
+          <h3>Контактные данные</h3>
           <p>
-            <MapPin size={17} /> Москва, просп. Вернадского, 78 (учебный адрес)
+            <MapPin size={17} /> Москва, просп. Вернадского, 78
           </p>
           <p>
             <Clock size={17} /> Пн–Вс, 10:00–21:00
@@ -182,9 +181,7 @@ export function Footer() {
         </div>
       </div>
       <div className="container footer-bottom">
-        <span>© {new Date().getFullYear()} POWERFORM</span>
-        <span>Ким Павел · ЭФБО-09-25 · КР №3</span>
-        <span>Демо-магазин. Без реальной оплаты.</span>
+        <span>© {new Date().getFullYear()} POWERFORM. Все права защищены.</span>
       </div>
     </footer>
   );
