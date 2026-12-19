@@ -111,7 +111,7 @@ export function Contacts() {
             [MapPin, "Адрес", "Москва, просп. Вернадского, 78"],
             [Phone, "Телефон", "+7 (099) 526-48-17"],
             [Clock, "Режим работы", "Ежедневно, 10:00–21:00"],
-            [Mail, "Электронная почта", "hello@powerform.example"],
+            [Mail, "Электронная почта", "hello@powerform.ru"],
             [
               MessageCircle,
               "Консультант",

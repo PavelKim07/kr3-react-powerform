@@ -176,7 +176,7 @@ export function Footer() {
             <Clock size={17} /> Пн–Вс, 10:00–21:00
           </p>
           <p>
-            <Mail size={17} /> hello@powerform.example
+            <Mail size={17} /> hello@powerform.ru
           </p>
           <Link to="/contacts">
             Написать нам <ArrowUpRight size={15} />
